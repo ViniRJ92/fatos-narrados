@@ -2,119 +2,119 @@
   "series": {
     "ipca-12m": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1980-12",
-      "last": "2026-10",
-      "lastValue": 4.63,
-      "count": 551
+      "last": "2026-11",
+      "lastValue": 4.82,
+      "count": 552
     },
     "ipca-mensal": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1980-01",
-      "last": "2026-10",
-      "lastValue": 0.14,
-      "count": 562
+      "last": "2026-11",
+      "lastValue": 0.36,
+      "count": 563
     },
     "ipca-alimentacao-domicilio": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 5.7194,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 8.0604,
+      "count": 234
     },
     "ipca-arroz": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 4.6822,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 10.232,
+      "count": 234
     },
     "ipca-carnes": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 12.0868,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 14.8488,
+      "count": 234
     },
     "ipca-cafe": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": -18.3952,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": -18.7757,
+      "count": 234
     },
     "ipca-gasolina": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 4.7032,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 4.4614,
+      "count": 234
     },
     "ipca-diesel": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 16.7927,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 17.1083,
+      "count": 234
     },
     "ipca-etanol": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": -3.0282,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": -0.1787,
+      "count": 234
     },
     "ipca-gas-botijao": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 3.3121,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 4.4425,
+      "count": 234
     },
     "ipca-energia": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 3.2511,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 2.4558,
+      "count": 234
     },
     "ipca-aluguel": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 4.0313,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 3.9794,
+      "count": 234
     },
     "ipca-plano-saude": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 5.6091,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 5.525,
+      "count": 234
     },
     "ipca-onibus": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2007-06",
-      "last": "2026-10",
-      "lastValue": 3.9677,
-      "count": 233
+      "last": "2026-11",
+      "lastValue": 4.7639,
+      "count": 234
     },
     "desocupacao": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2012-03",
       "last": "2026-10",
       "lastValue": 5.1,
@@ -122,7 +122,7 @@
     },
     "rendimento-real": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2012-03",
       "last": "2026-10",
       "lastValue": 3812,
@@ -130,7 +130,7 @@
     },
     "pib-4t": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1996-03",
       "last": "2026-09",
       "lastValue": 2,
@@ -138,15 +138,15 @@
     },
     "ibc-br": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2003-01",
-      "last": "2026-09",
-      "lastValue": 109.77734,
-      "count": 285
+      "last": "2026-10",
+      "lastValue": 109.94936,
+      "count": 286
     },
     "divida-bruta": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2006-12",
       "last": "2026-10",
       "lastValue": 83.7,
@@ -154,7 +154,7 @@
     },
     "divida-liquida": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2001-12",
       "last": "2026-10",
       "lastValue": 69.7,
@@ -162,7 +162,7 @@
     },
     "resultado-primario": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2002-11",
       "last": "2026-10",
       "lastValue": -0.4,
@@ -170,7 +170,7 @@
     },
     "resultado-nominal": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2002-11",
       "last": "2026-10",
       "lastValue": -9.43,
@@ -178,7 +178,7 @@
     },
     "juros-nominais": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2002-11",
       "last": "2026-10",
       "lastValue": 9.03,
@@ -186,7 +186,7 @@
     },
     "selic": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1999-03",
       "last": "2026-12",
       "lastValue": 13.75,
@@ -194,15 +194,15 @@
     },
     "dolar": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1994-07",
       "last": "2026-12",
-      "lastValue": 5.6653,
+      "lastValue": 5.6737,
       "count": 390
     },
     "exportacoes": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1995-01",
       "last": "2026-10",
       "lastValue": 37887,
@@ -210,7 +210,7 @@
     },
     "importacoes": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1995-01",
       "last": "2026-10",
       "lastValue": 29399.2,
@@ -218,7 +218,7 @@
     },
     "saldo-comercial": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1995-01",
       "last": "2026-10",
       "lastValue": 8487.8,
@@ -226,7 +226,7 @@
     },
     "pib-anual": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1996",
       "last": "2025",
       "lastValue": 2.5,
@@ -234,7 +234,7 @@
     },
     "despesas-funcao": {
       "ok": true,
-      "fetchedAt": "2026-12-11T04:07:23.657Z",
+      "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "2015",
       "last": "2025",
       "count": 11
@@ -247,5 +247,5 @@
       "count": 94691
     }
   },
-  "updatedAt": "2026-12-11T04:07:23.657Z"
+  "updatedAt": "2026-12-12T03:56:32.747Z"
 }
