@@ -2,7 +2,7 @@
   "series": {
     "ipca-12m": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "1980-12",
       "last": "2026-11",
       "lastValue": 4.82,
@@ -10,7 +10,7 @@
     },
     "ipca-mensal": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "1980-01",
       "last": "2026-11",
       "lastValue": 0.36,
@@ -18,7 +18,7 @@
     },
     "ipca-alimentacao-domicilio": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 8.0604,
@@ -26,7 +26,7 @@
     },
     "ipca-arroz": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 10.232,
@@ -34,7 +34,7 @@
     },
     "ipca-carnes": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 14.8488,
@@ -42,7 +42,7 @@
     },
     "ipca-cafe": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": -18.7757,
@@ -50,7 +50,7 @@
     },
     "ipca-gasolina": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 4.4614,
@@ -58,7 +58,7 @@
     },
     "ipca-diesel": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 17.1083,
@@ -66,7 +66,7 @@
     },
     "ipca-etanol": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": -0.1787,
@@ -74,7 +74,7 @@
     },
     "ipca-gas-botijao": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 4.4425,
@@ -82,7 +82,7 @@
     },
     "ipca-energia": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 2.4558,
@@ -90,7 +90,7 @@
     },
     "ipca-aluguel": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 3.9794,
@@ -98,7 +98,7 @@
     },
     "ipca-plano-saude": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 5.525,
@@ -106,7 +106,7 @@
     },
     "ipca-onibus": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2007-06",
       "last": "2026-11",
       "lastValue": 4.7639,
@@ -114,7 +114,7 @@
     },
     "desocupacao": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2012-03",
       "last": "2026-10",
       "lastValue": 5.1,
@@ -122,7 +122,7 @@
     },
     "rendimento-real": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2012-03",
       "last": "2026-10",
       "lastValue": 3812,
@@ -130,7 +130,7 @@
     },
     "pib-4t": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "1996-03",
       "last": "2026-09",
       "lastValue": 2,
@@ -138,7 +138,7 @@
     },
     "ibc-br": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2003-01",
       "last": "2026-10",
       "lastValue": 109.94936,
@@ -146,7 +146,7 @@
     },
     "divida-bruta": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2006-12",
       "last": "2026-10",
       "lastValue": 83.7,
@@ -154,7 +154,7 @@
     },
     "divida-liquida": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2001-12",
       "last": "2026-10",
       "lastValue": 69.7,
@@ -162,7 +162,7 @@
     },
     "resultado-primario": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2002-11",
       "last": "2026-10",
       "lastValue": -0.4,
@@ -170,7 +170,7 @@
     },
     "resultado-nominal": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2002-11",
       "last": "2026-10",
       "lastValue": -9.43,
@@ -178,55 +178,65 @@
     },
     "juros-nominais": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2002-11",
       "last": "2026-10",
       "lastValue": 9.03,
       "count": 288
     },
     "selic": {
-      "ok": true,
+      "ok": false,
       "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1999-03",
       "last": "2026-12",
       "lastValue": 13.75,
-      "count": 334
+      "count": 334,
+      "error": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2025",
+      "failedAt": "2026-12-13T02:33:22.091Z"
     },
     "dolar": {
-      "ok": true,
+      "ok": false,
       "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1994-07",
       "last": "2026-12",
       "lastValue": 5.6737,
-      "count": 390
+      "count": 390,
+      "error": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/07/1994&dataFinal=31/12/2002",
+      "failedAt": "2026-12-13T02:33:22.091Z"
     },
     "exportacoes": {
-      "ok": true,
+      "ok": false,
       "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1995-01",
       "last": "2026-10",
       "lastValue": 37887,
-      "count": 382
+      "count": 382,
+      "error": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.22708/dados?formato=json",
+      "failedAt": "2026-12-13T02:33:22.091Z"
     },
     "importacoes": {
-      "ok": true,
+      "ok": false,
       "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1995-01",
       "last": "2026-10",
       "lastValue": 29399.2,
-      "count": 382
+      "count": 382,
+      "error": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.22709/dados?formato=json",
+      "failedAt": "2026-12-13T02:33:22.091Z"
     },
     "saldo-comercial": {
-      "ok": true,
+      "ok": false,
       "fetchedAt": "2026-12-12T03:56:32.747Z",
       "first": "1995-01",
       "last": "2026-10",
       "lastValue": 8487.8,
-      "count": 382
+      "count": 382,
+      "error": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json",
+      "failedAt": "2026-12-13T02:33:22.091Z"
     },
     "pib-anual": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "1996",
       "last": "2025",
       "lastValue": 2.5,
@@ -234,7 +244,7 @@
     },
     "despesas-funcao": {
       "ok": true,
-      "fetchedAt": "2026-12-12T03:56:32.747Z",
+      "fetchedAt": "2026-12-13T02:33:22.091Z",
       "first": "2015",
       "last": "2025",
       "count": 11
@@ -247,5 +257,5 @@
       "count": 94691
     }
   },
-  "updatedAt": "2026-12-12T03:56:32.747Z"
+  "updatedAt": "2026-12-13T02:33:22.091Z"
 }
